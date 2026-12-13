@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "humanoid": [
+      { "texture": "theabyss:deep_diver" }
+    ],
+    "humanoid_leggings": [
+      { "texture": "theabyss:deep_diver" }
+    ]
+  }
+}
